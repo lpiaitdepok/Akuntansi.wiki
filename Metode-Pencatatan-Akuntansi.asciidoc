@@ -1,0 +1,16 @@
+Metode Pencatatan di Jurnal Penyesuaian:
+
+* Pendapatan
+** Akrual basis
+** Kas basis
+
+* Piutang
+** Metode Langsung(Direct Method)
+** Metode Tidak Langsung / Metode Cadangan (Indirect / Allowance Method)
+
+* Akumulasi Penyusutan
+** Metode Penyusutan Garis Lurus (Straight Line Method)
+** Metode Penyusutan Saldo Menurun Ganda (Double Declining Balance Method)
+** Metode Penyusutan Jumlah Angka Tahun (Sum of The Year Digit Method)
+** Metode Penyusutan Satuan Jam Kerja (Service Hours Method)
+** Metode Penyusutan Satuan Hasil Produksi (Productive Output Method)
